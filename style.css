@@ -29,7 +29,10 @@ body {
 }
 
 .hero-block {
-    background: white;
+    background: #ffffff42;
+    padding: 50px;
+    border-radius: 100px;
+    border: 1px solid white;
 }
 
 .hero h1 {
