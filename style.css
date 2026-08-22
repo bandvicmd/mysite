@@ -23,8 +23,13 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
 
     text-align: center;
+}
+
+.hero-block {
+    background: white;
 }
 
 .hero h1 {
@@ -34,4 +39,9 @@ body {
     letter-spacing: 2px;
 
     text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+    font-size: 32px;
+    color: #90eba0;
 }
